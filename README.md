@@ -1,2 +1,2 @@
 # Shreya-Medico
-Simple Medicial Website
+Simple Medical Website
