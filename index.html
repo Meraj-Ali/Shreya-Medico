@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shreya Medico</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+body {margin:0;font-family:Poppins;background:#f4f8fb;}
+
+header {
+    background: linear-gradient(135deg,#0a6ebd,#0dcaf0);
+    color:white;text-align:center;padding:40px 20px;
+}
+
+.hero {text-align:center;padding:50px 20px;}
+
+.btn {
+    padding:12px 22px;margin:10px;border-radius:30px;
+    text-decoration:none;font-weight:500;display:inline-block;
+}
+
+.whatsapp {background:#25D366;color:white;}
+.call {background:#0a6ebd;color:white;}
+
+.section {padding:50px 20px;text-align:center;}
+
+.cards {
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:20px;margin-top:20px;
+}
+
+.card {
+    background:white;padding:20px;border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.08);
+}
+
+.highlight {
+    background:#0a6ebd;color:white;padding:40px 20px;
+}
+
+input, textarea {
+    width:90%;padding:10px;margin:10px;
+    border-radius:8px;border:1px solid #ccc;
+}
+
+button {
+    padding:12px 20px;border:none;
+    background:#25D366;color:white;border-radius:8px;
+}
+
+.footer {background:#0a6ebd;color:white;text-align:center;padding:70px;}
+
+.sticky {
+    position:fixed;bottom:0;width:100%;
+    background:#25D366;text-align:center;padding:15px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Shreya Medico</h1>
+    <p>Aapka Bharosemand Medical Store</p>
+</header>
+
+<section class="hero">
+    <h2>Har Zarurat ki Dawai Ek Jagah</h2>
+    <p>Doctor ke prescription wali medicines ab aasani se available</p>
+
+    <a class="btn whatsapp" href="https://wa.me/917903268179?text=Hi%2C%20mujhe%20medicine%20order%20karni%20hai">Order on WhatsApp</a>
+    <a class="btn call" href="tel:7903268179">Call Now</a>
+</section>
+
+<section class="section">
+    <h2>Kyun Choose Kare?</h2>
+    <div class="cards">
+        <div class="card">✔ Genuine Medicines</div>
+        <div class="card">✔ 5–15% Discount</div>
+        <div class="card">✔ Fast Delivery</div>
+        <div class="card">✔ WhatsApp Support</div>
+    </div>
+</section>
+
+<section class="highlight">
+    <h2>Special Service</h2>
+    <p>
+        Alag-alag cities ke doctors ke likhe hue medicines bhi yahin milte hain
+    </p>
+    <p><b>Gopalganj | Siwan | Patna | Gorakhpur | Lucknow | Delhi</b></p>
+</section>
+
+<section class="section">
+    <h2>Upload Prescription</h2>
+    <p>Form fill karo ya WhatsApp par bhejo</p>
+
+    <form onsubmit="sendToWhatsApp(); return false;">
+        <input type="text" id="name" placeholder="Your Name" required><br>
+        <input type="text" id="phone" placeholder="Phone Number" required><br>
+        <textarea id="msg" placeholder="Medicine / Requirement"></textarea><br>
+        <button type="submit">Send on WhatsApp</button>
+    </form>
+</section>
+
+<section class="section">
+    <h2>Kaise Order Kare?</h2>
+
+    <div class="cards">
+        <div class="card">1️⃣ Prescription WhatsApp kare</div>
+        <div class="card">2️⃣ Price confirm kare</div>
+        <div class="card">3️⃣ Ghar par delivery paaye</div>
+    </div>
+</section>
+
+<section class="section">
+    <h2>Products</h2>
+
+    <div class="cards">
+        <div class="card">💊 General Medicines</div>
+        <div class="card">💉 Prescription Drugs</div>
+        <div class="card">🧴 Health Products</div>
+        <div class="card">👶 Baby Care</div>
+    </div>
+</section>
+
+<section class="section">
+    <h2>Find Us</h2>
+
+    <iframe 
+    src="https://www.google.com/maps?q=Kuchaykot&output=embed"
+    width="90%" height="250" style="border:0;"></iframe>
+
+    <p><b>Phone: 7903268179</b></p>
+</section>
+
+<div class="footer">
+    <h2>Swasthya mein samjhauta nahi — bharosa sirf <b>Shreya Medico</b> par!</h2>
+</div>
+
+<div class="sticky">
+    <a href="https://wa.me/917903268179?text=Hi%2C%20mujhe%20medicine%20order%20karni%20hai" style="color:white;text-decoration:none;">
+        👉 Order on WhatsApp
+    </a>
+</div>
+
+<script>
+function sendToWhatsApp(){
+    let name = document.getElementById("name").value;
+    let phone = document.getElementById("phone").value;
+    let msg = document.getElementById("msg").value;
+
+    let url = "https://wa.me/917903268179?text="
+    + "Name: " + name + "%0a"
+    + "Phone: " + phone + "%0a"
+    + "Requirement: " + msg;
+
+    window.open(url, '_blank');
+}
+</script>
+
+</body>
+</html>
